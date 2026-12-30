@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "input_len": 8193,
+  "output_len": 1024,
+  "source": "test.jsonl",
+  "source_sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+  "question_id": "test.jsonl:line-1310",
+  "category": null,
+  "category_filter": null,
+  "tokenizer": "/path/to/DeepSeek-V4.1-Flash-1017",
+  "tokenizer_class": "CachedDSV41TokenizersBackend",
+  "tokenizer_files": {
+    "config.json": "8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879",
+    "tokenizer_config.json": "6ac8c8dc065ed118161d02dd532749ae3f52c243deac27872134fae2f50d8547",
+    "tokenizer.json": "c90dfa01249db1be4245780a052ede752e1361c612ac6d08e2bdada7d599476b"
+  },
+  "template_sha256": null,
+  "tokenizer_mode": "deepseek_v41",
+  "transformers": "5.22.2",
+  "tokenizers": "0.23.3",
+  "output_sha256": "37b6f2b75866dbf18e37ce5d752dcf69e0cdfcc9725311467a9df0cd5fbc157e",
+  "bench_command": "vllm bench serve --backend openai --endpoint /v1/completions --model dsv41 --tokenizer /path/to/DeepSeek-V4.1-Flash-1017 --dataset-name custom --dataset-path inputs/gsm8k-seed42/custom.jsonl --num-prompts 256 --tokenizer-mode deepseek_v41 --max-concurrency 128 --custom-output-len 1024",
+  "source_format": "gsm8k",
+  "source_line": 1310,
+  "selected_question": "The girls are trying to raise money for a carnival. Kim raises $320 more than Alexandra, who raises $430, and Maryam raises $400 more than Sarah, who raises $300. How much money, in dollars, did they all raise in total?",
+  "answer_included": false,
+  "assembly": "repeat one question separated by two newlines; trim middle to exact templated length",
+  "repetitions_before_trim": 256
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "file": "train.jsonl",
+    "records": 7473,
+    "bytes": 4166206,
+    "sha256": "17F347DC51477C50D4EFB83959DBB7C56297ABA886E5544EE2AAED3024813465",
+    "source": "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/train.jsonl"
+  },
+  {
+    "file": "test.jsonl",
+    "records": 1319,
+    "bytes": 749738,
+    "sha256": "3730D312F6E3440559ACE48831E51066ACACA737F6EABEC99BCCB9E4B3C39D14",
+    "source": "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/test.jsonl"
+  }
+]

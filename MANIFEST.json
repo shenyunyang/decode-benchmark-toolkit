@@ -1,0 +1,74 @@
+{
+  "datasets/gsm8k/source-manifest.json": {
+    "bytes": 572,
+    "sha256": "2ea90307901ba76a5999635a3e349ed8f8257c318081f1434c4345bc276dddbb"
+  },
+  "datasets/gsm8k/test.jsonl": {
+    "bytes": 749738,
+    "sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14"
+  },
+  "datasets/speed-bench/provenance.json": {
+    "bytes": 1310,
+    "sha256": "ca068fe0c645bd4ad9dcff77287ac316d87b6dea18ba8cf66ba39baa1d56bc26"
+  },
+  "datasets/speed-bench/throughput_16k.jsonl": {
+    "bytes": 6533292,
+    "sha256": "e0757e3e92cbbced97c17a1c92e0e20becff6538ed81a7578dd5a908448b9de8"
+  },
+  "fixed-length/prepare.py": {
+    "bytes": 8780,
+    "sha256": "63bf269a9f550db3fd5f1992147d28f5d9be7a52ded51cd7c4d63e95d4a3f973"
+  },
+  "fixed-length/requirements.txt": {
+    "bytes": 54,
+    "sha256": "4de401e02d9a7a3f3e069c45c6a02fb000bd73bdab2d9b3403340b8e167bb026"
+  },
+  "fixed-length/smoke.py": {
+    "bytes": 1889,
+    "sha256": "1eed5ef9b459df66d55d7f93736d3a1e812d6b8c35decbe3473e1a83b8a60bee"
+  },
+  "inputs/gsm8k-seed42/custom.jsonl": {
+    "bytes": 34355,
+    "sha256": "37b6f2b75866dbf18e37ce5d752dcf69e0cdfcc9725311467a9df0cd5fbc157e"
+  },
+  "inputs/gsm8k-seed42/manifest.json": {
+    "bytes": 1640,
+    "sha256": "e7722f75cff1a6396b038abfa70e78352b148be6398baa084f95e406f674e267"
+  },
+  "inputs/gsm8k-seed43/custom.jsonl": {
+    "bytes": 30269,
+    "sha256": "4260093f79c190b6625d39e60c31e388a78de8b8d8d6273ba975652a3f4022df"
+  },
+  "inputs/gsm8k-seed43/manifest.json": {
+    "bytes": 1564,
+    "sha256": "a1a001173deed1384514c080d9310ecb0ff0e31eb07e0dd377ffcd252720f289"
+  },
+  "inputs/speed-default/custom.jsonl": {
+    "bytes": 30602,
+    "sha256": "3468c75d4cafd9cef991ad8d4c05e9333561f1289ec31a01982a5b16b0efa8a1"
+  },
+  "inputs/speed-default/manifest.json": {
+    "bytes": 1212,
+    "sha256": "c56cf026d4648f1fc0728ce736b1ef82639e713b3545f9cac1f4d58cf808dbe7"
+  },
+  "inputs/speed-low/custom.jsonl": {
+    "bytes": 35516,
+    "sha256": "a8aec0862981233d6787ec4c6924edd4dceed7d45a89c14435093009735dbc3d"
+  },
+  "inputs/speed-low/manifest.json": {
+    "bytes": 1216,
+    "sha256": "85cd213b3ac42f250703bb3a6358237e231e9d0f16f1df858e185db4f9ec97b4"
+  },
+  "README.md": {
+    "bytes": 7511,
+    "sha256": "118a7ea8556dd5aa43eba67f42dfa7a8dd3c42d78a1168a856f402ac69477e95"
+  },
+  "run_bench.py": {
+    "bytes": 4201,
+    "sha256": "2cf873ed7ca4cf77f522e1e6bd1ea437e2c7522c1ced1405211988d0c23ad146"
+  },
+  "verify.py": {
+    "bytes": 357,
+    "sha256": "cce387b7858c30b99076a6b24db4c75b8b31baeaaa78e762fae6197da37b0bbf"
+  }
+}

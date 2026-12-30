@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "input_len": 8193,
+  "output_len": 1024,
+  "source": "throughput_16k.jsonl",
+  "source_sha256": "f93ad7a52dabe3d44370e42056c401d2d0fa5891f77a5af668ec7fe3e9c9d249",
+  "question_id": "c8990a42a4bb52ddb95d3e1679956f6e",
+  "category": "low_entropy",
+  "category_filter": "low_entropy",
+  "tokenizer": "/path/to/DeepSeek-V4.1-Flash-1017",
+  "tokenizer_class": "CachedDSV41TokenizersBackend",
+  "tokenizer_files": {
+    "config.json": "8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879",
+    "tokenizer_config.json": "6ac8c8dc065ed118161d02dd532749ae3f52c243deac27872134fae2f50d8547",
+    "tokenizer.json": "c90dfa01249db1be4245780a052ede752e1361c612ac6d08e2bdada7d599476b"
+  },
+  "template_sha256": null,
+  "tokenizer_mode": "deepseek_v41",
+  "transformers": "5.22.2",
+  "tokenizers": "0.23.3",
+  "output_sha256": "a8aec0862981233d6787ec4c6924edd4dceed7d45a89c14435093009735dbc3d",
+  "bench_command": "vllm bench serve --backend openai --endpoint /v1/completions --model dsv41 --tokenizer /path/to/DeepSeek-V4.1-Flash-1017 --dataset-name custom --dataset-path inputs/speed-low/custom.jsonl --num-prompts 256 --tokenizer-mode deepseek_v41 --max-concurrency 128 --custom-output-len 1024"
+}
